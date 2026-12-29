@@ -42,6 +42,16 @@ All three run in your browser (what you paste is not uploaded). The source is pu
 
 ---
 
+## Written fix guides
+
+- [Android 16 KB page size: find and fix unaligned `.so` libraries](https://gist.github.com/Kelvarion/6d65588bfaade6c5693b5f3ec543597f)
+- [Google Play Data Safety rejections: transitive SDKs and old testing builds](https://gist.github.com/Kelvarion/94d41745e604b6716a28754247ccf348)
+- [Supabase RLS `42501` and a `COALESCE` policy that exposes unowned rows](https://gist.github.com/Kelvarion/b4a1917b4caa5e6bedd12e89fb4e1371)
+- [Next.js App Router Stripe webhook `400`](https://gist.github.com/Kelvarion/c8e7bfdf8d0bcef0d9041b8e1a677aa6)
+- [App Store rejections `2.1`, `4.2`, `4.3`, `5.1.1(v)`: checklist](https://gist.github.com/Kelvarion/a10c387c0f88e191b46a1bee8b2a8deb)
+
+---
+
 ## Fixed-Scope Async Rescue Desk
 
 If you want one concrete blocker diagnosed and fixed in writing, without calls or hourly surprises:
